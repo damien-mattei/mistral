@@ -5,6 +5,14 @@ shows the map of the wind of Poseidon (or the map of the jellyfish of Meduseo, i
 tab. At the right, the live wind of Winds-Up for several spots, one in each tab, and below it the forecasts of the wind
 for the region Provence-Alpes-Côte d'Azur.
 
+![Mistral: the wind of Poseidon, Windguru, Winds-Up and Météo-France](media/mistral.jpg)
+
+At the start, the map of the jellyfish of Meduseo, centered from Marseille to Nice:
+
+![Mistral: the jellyfish of Meduseo](media/mistral-jellyfish.jpg)
+
+A video of the first 20 seconds: [media/mistral-startup.mp4](media/mistral-startup.mp4).
+
 The pages:
 
 - the forecast of the wind at 10 m of the [Poseidon system](https://poseidon.hcmr.gr/) (HCMR, Greece), for today at
@@ -51,7 +59,7 @@ cookies are not blocked. WebKit compiles the rules in `~/.local/share/mistral/co
 
 ## Requirements
 
-- Racket with the package Scheme-PLUS-for-Racket, with `declare-literal` (the version after 21.1.1)
+- Racket with the package Scheme-PLUS-for-Racket, version 21.2 or later (for `declare-literal`)
 - Linux with WebKitGTK 4.1 (`libwebkit2gtk-4.1`), the web engine shown inside the window of racket/gui (GTK 3)
 
 ## Run
