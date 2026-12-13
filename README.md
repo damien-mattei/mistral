@@ -11,7 +11,9 @@ At the start, the map of the jellyfish of Meduseo, centered from Marseille to Ni
 
 ![Mistral: the jellyfish of Meduseo](media/mistral-jellyfish.jpg)
 
-A video of the first 20 seconds: [media/mistral-startup.mp4](media/mistral-startup.mp4).
+The first 20 seconds (also as a video: [media/mistral-startup.mp4](media/mistral-startup.mp4)):
+
+![Mistral: the first 20 seconds](media/mistral-startup.webp)
 
 The pages:
 
